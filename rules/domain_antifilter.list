@@ -1,11 +1,12 @@
 # NAME: domain_antifilter.list
 # REPO: https://github.com/yuriichv/shadowrocket-configuration-file
-# UPDATED: 2026-12-01 20:14:10 MSK
+# UPDATED: 2026-12-03 01:36:31 MSK
 # SOURCE: https://community.antifilter.download/list/domains.lst
-# Количество доменов: 485
+# Количество доменов: 486
 DOMAIN-SUFFIX,10minutemail.com
 DOMAIN-SUFFIX,1337x.to
 DOMAIN-SUFFIX,4pda.to
+DOMAIN-SUFFIX,64.media.tumblr.com
 DOMAIN-SUFFIX,7tv.app
 DOMAIN-SUFFIX,ab.chatgpt.com
 DOMAIN-SUFFIX,abook-club.ru
