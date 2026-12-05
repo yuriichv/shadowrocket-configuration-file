@@ -1,6 +1,6 @@
 # NAME: domains_banking.list
 # REPO: https://github.com/yuriichv/shadowrocket-configuration-file
-# UPDATED: 2026-12-04 04:54:59 MSK
+# UPDATED: 2026-12-05 11:55:32 MSK
 # SOURCE: https://www.cbr.ru/banking_sector/credit/cowebsites/
 # TOTAL: 1047
 DOMAIN-SUFFIX,1.psbank.ru
