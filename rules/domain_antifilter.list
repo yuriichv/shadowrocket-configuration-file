@@ -1,6 +1,6 @@
 # NAME: domain_antifilter.list
 # REPO: https://github.com/yuriichv/shadowrocket-configuration-file
-# UPDATED: 2026-12-16 15:12:43 MSK
+# UPDATED: 2026-12-17 10:01:33 MSK
 # SOURCE: https://community.antifilter.download/list/domains.lst
 # Количество доменов: 486
 DOMAIN-SUFFIX,10minutemail.com
